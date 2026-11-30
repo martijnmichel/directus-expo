@@ -144,6 +144,14 @@ export default function RootLayout({
               .
             </p>
             <nav className="flex items-center gap-4 text-sm text-zinc-600">
+              <a
+                href="https://dkit.run"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-pink-500 transition-colors"
+              >
+                dkit
+              </a>
               <Link
                 href="/privacy"
                 className="hover:text-pink-500 transition-colors"
